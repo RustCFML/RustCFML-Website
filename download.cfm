@@ -161,7 +161,7 @@ rustcfml --build ./mytool --mode cli --entry main.cfm</code></pre>
       <div class="term">
         <div class="term-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="term-name">shell</span></div>
 <pre class="term-body"><code>$ rustcfml --version
-<span class="tk-str">RustCFML v0.653.14</span>
+<span class="tk-str">RustCFML <cfoutput>#( application.version )#</cfoutput></span>
 
 $ rustcfml -r
 <span class="tk-com"># a REPL over real CFML</span>
